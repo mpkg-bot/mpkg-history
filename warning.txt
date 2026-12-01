@@ -1,5 +1,4 @@
-failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|curl|iperf3|boinc|sumatrapdf|veracrypt
-merging veracrypt
+failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|curl|iperf3|boinc|sumatrapdf
 merging IntelWirelessDriver.admin
 merging sumatrapdf
 merging GeForceGameReadyDriver.dch.notebook
@@ -15,5 +14,6 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging Nimbus.FML_winget
-deprecate VisualStudioCode.CLI_winget
+merging AnkamaLauncher_winget
+merging LemonTree.Connect.Polarion_winget
+deprecate Nimbus.FML_winget
