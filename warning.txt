@@ -15,3 +15,7 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
+merging OpenResumeBuilder_winget
+merging Chrome.Beta.EXE_winget
+merging Pave_winget
+merging WishPilot_winget
