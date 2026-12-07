@@ -1,5 +1,4 @@
-failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|curl|iperf3|boinc|sumatrapdf|veracrypt
-merging veracrypt
+failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|curl|iperf3|boinc|sumatrapdf
 merging IntelWirelessDriver.admin
 merging sumatrapdf
 merging GeForceGameReadyDriver.dch.notebook
@@ -15,8 +14,9 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging Duplicati.Canary_winget
-deprecate OpenResumeBuilder_winget
-deprecate Chrome.Beta.EXE_winget
-deprecate Pave_winget
-deprecate WishPilot_winget
+merging PROFILER_winget
+merging ZWCAD.Mechanical.2026_winget
+merging Bloxstrap_winget
+merging GPROXY.Desktop_winget
+merging Editor_winget
+deprecate Duplicati.Canary_winget
