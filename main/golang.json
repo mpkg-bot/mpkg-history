@@ -1,11 +1,11 @@
 {
     "id": "golang",
-    "ver": "1.27.4",
+    "ver": "1.27.5",
     "arch": {
-        "64bit": "https://golang.org/dl/go1.27.4.windows-amd64.msi"
+        "64bit": "https://golang.org/dl/go1.27.5.windows-amd64.msi"
     },
     "sha256": {
-        "64bit": "ae9e383a027ac83c227efd0be3173bf98bccfa5d966a206dff7998f4a3d8449c"
+        "64bit": "aa4ca18ae9a33bf7b2ef598cd761df627b8b20f1eca38b9e45ea57e65fd3d164"
     },
     "changelog": "https://golang.org/doc/devel/release.html"
 }

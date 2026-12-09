@@ -1,14 +1,14 @@
 {
     "id": "python3.15",
-    "ver": "3.15.2",
-    "date": "2026-10-26",
+    "ver": "3.15.3",
+    "date": "2026-12-08",
     "arch": {
-        "32bit": "https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe",
-        "64bit": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe"
+        "32bit": "https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe",
+        "64bit": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe"
     },
     "sha256": {
-        "32bit": "md5:34.3\u00a0MB",
-        "64bit": "md5:35.9\u00a0MB"
+        "32bit": "md5:32.5\u00a0MB",
+        "64bit": "md5:34.2\u00a0MB"
     },
-    "changelog": "https://docs.python.org/release/3.15.2/whatsnew/changelog.html#changelog"
+    "changelog": "https://docs.python.org/release/3.15.3/whatsnew/changelog.html#changelog"
 }
