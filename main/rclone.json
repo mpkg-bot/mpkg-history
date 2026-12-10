@@ -1,14 +1,14 @@
 {
     "id": "rclone",
-    "ver": "1.76.0",
-    "date": "2026-11-06",
+    "ver": "1.76.1",
+    "date": "2026-12-09",
     "arch": {
-        "32bit": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-386.zip",
-        "64bit": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip"
+        "32bit": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-386.zip",
+        "64bit": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip"
     },
     "sha256": {
-        "32bit": "b9c8d062ff61e2addfc31c1981219d90f99e0012cba45b649f728082ad810d5c",
-        "64bit": "8b4fd2737ade4e70c057ef4a49deb7cffe94b0fb9d7587c189d149823f21a1dc"
+        "32bit": "7c54d5f4bbce65d766e6d407787ac0d6685ee7d8c7eeb5a488840463865ca812",
+        "64bit": "dd427474e0cdb8bf1461c742340c893f153ec7bede92e5c1c80659248ec1dfa8"
     },
     "changelog": "https://github.com/rclone/rclone/releases/latest",
     "bin": [
