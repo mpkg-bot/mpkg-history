@@ -1,5 +1,5 @@
-failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|ffmpeg|curl|iperf3|boinc|sumatrapdf
-merging ffmpeg
+failed: xpdf-tools|qbittorrent|sqlitebrowser|quiterss.portable|mpv.portable|IntelWirelessDriver.admin|wireshark|imdisk|ultradefrag|nodejs-lts|GeForceGameReadyDriver.dch.notebook|curl|iperf3|boinc|sumatrapdf|veracrypt
+merging veracrypt
 merging IntelWirelessDriver.admin
 merging sumatrapdf
 merging GeForceGameReadyDriver.dch.notebook
@@ -15,10 +15,8 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-deprecate PartitionEditor.Professional_winget
-merging TeamViewer.QuickSupport_winget
-merging PartitionEditor.Enterprise_winget
-merging PDFelement.CN_winget
-deprecate PartitionEditor.Professional_winget
-deprecate Acrobat.Reader.64-bit_winget
-deprecate Edge.Beta_winget
+merging VCam_winget
+merging VisualStudioCode.Insiders_winget
+deprecate TeamViewer.QuickSupport_winget
+deprecate PartitionEditor.Enterprise_winget
+deprecate PDFelement.CN_winget
