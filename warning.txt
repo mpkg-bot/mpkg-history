@@ -15,8 +15,10 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging VCam_winget
-merging VisualStudioCode.Insiders_winget
-deprecate TeamViewer.QuickSupport_winget
-deprecate PartitionEditor.Enterprise_winget
-deprecate PDFelement.CN_winget
+merging Thorium.SSE4_winget
+merging Pane_winget
+merging EVKey_winget
+merging Basilisk_winget
+merging Mihomo.GOAMD64v2_winget
+deprecate VCam_winget
+deprecate VisualStudioCode.Insiders_winget
