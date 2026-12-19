@@ -1,12 +1,12 @@
 {
     "id": "calibre",
-    "ver": "9.20.0",
-    "date": "2026-12-04",
+    "ver": "9.21.0",
+    "date": "2026-12-18",
     "arch": {
         "64bit": "https://download.calibre-ebook.com/{ver}/calibre-64bit-{ver}.msi"
     },
     "sha256": {
-        "64bit": "sha512:dd36c4589718f57738634a2c3b104eebf8c95752cac849b108b2313d886fb35f1c2afce890069145fd634d6f0b96335a6aebe13d0fbcd7acbaa286af53853849"
+        "64bit": "sha512:7397010c192a5fa2309628dd5f8b7401711e10dc14e2429fa4fcb532ebf93f2cb6b51dc6b0d2fe96cbe597232ab72fed404b1e24cdaceb8929c23fbdba88b4d2"
     },
     "changelog": "https://calibre-ebook.com/whats-new",
     "args": "/quiet"
