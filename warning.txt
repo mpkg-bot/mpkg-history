@@ -14,9 +14,9 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging DBeaver.Ultimate_winget
-deprecate IPVTest_winget
-deprecate helloworld.package_winget
-deprecate AccessDatabaseEngine2016_winget
-deprecate Mumble.Client_winget
-deprecate Setup_test_winget
+merging Quicken_winget
+merging WPSOffice.CN_winget
+merging MSGtoPDFConverter_winget
+merging PAIR_winget
+merging Onepix.Client_winget
+deprecate DBeaver.Ultimate_winget
