@@ -1,9 +1,9 @@
 {
     "id": "clink",
-    "ver": "1.9.37",
-    "date": "2026-11-23",
+    "ver": "1.9.38",
+    "date": "2026-12-23",
     "links": [
-        "https://github.com/chrisant996/clink/releases/download/v1.9.37/clink.1.9.37.7ac257.zip"
+        "https://github.com/chrisant996/clink/releases/download/v1.9.38/clink.1.9.38.b2497f.zip"
     ],
     "changelog": "https://github.com/chrisant996/clink/releases/latest",
     "bin": [
