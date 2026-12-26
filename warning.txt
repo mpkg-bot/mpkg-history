@@ -14,10 +14,8 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging ida-free_scoop
-merging Lorenz_winget
-merging CSVtoVCFConverter_winget
-merging tidy_winget
-deprecate Vencord.Canary_winget
-deprecate TeamViewer.Host_winget
-deprecate AI_winget
+merging phantomjs_scoop
+deprecate ida-free_scoop
+deprecate Lorenz_winget
+deprecate CSVtoVCFConverter_winget
+deprecate tidy_winget
