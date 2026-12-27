@@ -1,4 +1,6 @@
-failed: xpdf-tools|mpv.portable|sqlitebrowser|wireshark|IntelWirelessDriver.admin|iperf3|quiterss.portable|curl|GeForceGameReadyDriver.dch.notebook|sumatrapdf|qbittorrent|ultradefrag|boinc|nodejs-lts|imdisk
+failed: xpdf-tools|mpv.portable|thunderbird|sqlitebrowser|wireshark|IntelWirelessDriver.admin|brave|iperf3|quiterss.portable|curl|GeForceGameReadyDriver.dch.notebook|sumatrapdf|qbittorrent|ultradefrag|boinc|nodejs-lts|imdisk
+merging thunderbird
+merging brave
 merging IntelWirelessDriver.admin
 merging sumatrapdf
 merging GeForceGameReadyDriver.dch.notebook
@@ -14,8 +16,6 @@ merging iperf3
 merging quiterss.portable
 merging nodejs-lts
 merging wireshark
-merging phantomjs_scoop
-deprecate ida-free_scoop
-deprecate Lorenz_winget
-deprecate CSVtoVCFConverter_winget
-deprecate tidy_winget
+deprecate phantomjs_scoop
+merging FastDL_winget
+merging ai.ggcode-cli_winget
